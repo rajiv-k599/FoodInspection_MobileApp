@@ -50,7 +50,11 @@
         {
           "photosPermission": "Food Inspection uses your photos to scan ingredient labels from your library."
         }
-      ]
+      ],
+      "expo-image",
+      "expo-status-bar",
+      "expo-web-browser",
+      ["./plugins/withCmakeVersion.js", "3.31.6"]
     ],
     "experiments": {
       "typedRoutes": true,
