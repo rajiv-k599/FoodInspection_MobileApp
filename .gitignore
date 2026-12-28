@@ -54,5 +54,7 @@ coverage/
 *.log
 Thumbs.db
 
-# personal Claude Code settings
-.claude/settings.local.json
+# editor and tool settings
+.claude/
+.vscode/
+.vs/
